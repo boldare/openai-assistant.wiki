@@ -1,6 +1,6 @@
 In this section, you will learn how to integrate the AI Assistant library into your NestJS application. The following steps will guide you through the process of setting up the library and creating simple functionalities.
 
-### Step 0: Prerequiring
+## Step 0: Prerequiring
 
 Before you start, you will need to have an account on the OpenAI platform and an API key. You can create an account [here](https://platform.openai.com/).
 
@@ -10,7 +10,7 @@ Open or create your NestJS application where you would like to integrate the AI 
 nest new project-name
 ```
 
-### Step 1: Installation
+## Step 1: Installation
 
 Install the library using npm:
 
@@ -18,7 +18,7 @@ Install the library using npm:
 npm i @boldare/ai-assistant --save
 ```
 
-### Step 2: Env variables
+## Step 2: Env variables
 
 Set up your environment variables, create environment variables in the `.env` file in the root directory of the project, and populate it with the necessary secrets. You will need to add the OpenAI API Key and the Assistant ID. The Assistant ID is optional, and you can leave it empty if you don't have an assistant yet.
 
@@ -38,7 +38,7 @@ OPENAI_API_KEY=
 ASSISTANT_ID=
 ```
 
-### Step 3: Configuration
+## Step 3: Configuration
 
 Configure the settings for your assistant. For more information about assistant parameters, you can refer to the [OpenAI documentation](https://platform.openai.com/docs/assistants/how-it-works/creating-assistants). A sample configuration can be found in ([chat.config.ts](apps%2Fapi%2Fsrc%2Fapp%2Fchat%2Fchat.config.ts)).
 
@@ -78,7 +78,7 @@ export class ChatbotModule {}
 
 Automatically, the library will add WebSockets ([chat.gateway.ts](libs/ai-assistant/src/lib/chat/chat.gateway.ts)) and a [REST API](https://assistant.ai.boldare.dev/api/docs) for the assistant. The WebSocket server will be available at the `/` endpoint, and the [REST API](https://assistant.ai.boldare.dev/api/docs) will be available at the `/api` endpoint (depending on the API prefix).
 
-#### Websockets events
+### Websockets events
 
 Currently, the library provides the following WebSocket events:
 
@@ -87,7 +87,7 @@ Currently, the library provides the following WebSocket events:
 | `send_message`     | The event is emitted when the user sends a message.      |
 | `message_received` | The event is emitted when the assistant sends a message. |
 
-### Step 4: Function calling
+## Step 4: Function calling
 
 Create a new service that extends the `AgentBase` class, fill the definition and implement the `output` method.
 
