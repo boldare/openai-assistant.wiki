@@ -14,5 +14,5 @@
 ## 📚 Table of contents
 
 1. [🤖 AI Assistant](https://github.com/boldare/ai-assistant/wiki/%F0%9F%A4%96-AI-Assistant)
-2. [👨‍💻 Repository](https://github.com/boldare/ai-assistant/wiki/%F0%9F%A4%96-AI-Assistant)
+2. [👨‍💻 Repository](https://github.com/boldare/ai-assistant/wiki/%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB-Repository)
 
