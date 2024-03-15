@@ -35,7 +35,7 @@ nest new project-name
 Install the library using npm:
 
 ```bash
-npm i @boldare/ai-assistant --save
+npm i @boldare/openai-assistant --save
 ```
 
 ### Step 2: Env variables
