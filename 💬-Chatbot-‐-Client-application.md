@@ -1,6 +1,6 @@
 The SPA application is based on the [Angular](https://angular.io/) framework. The application is a simple chatbot client that uses the `@boldare/ai-assistant` library to communicate with the assistant.
 
-The configuration of the application is located in the [environment.ts](spa/src/environments/environment.ts) file. 
+The configuration of the application is located in the [environment.ts](https://github.com/boldare/openai-assistant/blob/main/apps/spa/src/environments/environment.ts) file. 
 
 You can change the configuration to match your environment.
 
