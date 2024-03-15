@@ -96,7 +96,7 @@ Import the AI Assistant module with your configuration into the module file wher
 export class ChatbotModule {}
 ```
 
-Automatically, the library will add WebSockets ([chat.gateway.ts](../../libs/ai-assistant/src/lib/chat/chat.gateway.ts)) and a [REST API](https://assistant.ai.boldare.dev/api/docs) for the assistant. The WebSocket server will be available at the `/` endpoint, and the [REST API](https://assistant.ai.boldare.dev/api/docs) will be available at the `/api` endpoint (depending on the API prefix).
+Automatically, the library will add WebSockets ([chat.gateway.ts](../../libs/openai-assistant/src/lib/chat/chat.gateway.ts)) and a [REST API](https://assistant.ai.boldare.dev/api/docs) for the assistant. The WebSocket server will be available at the `/` endpoint, and the [REST API](https://assistant.ai.boldare.dev/api/docs) will be available at the `/api` endpoint (depending on the API prefix).
 
 #### Websockets events
 
@@ -155,7 +155,7 @@ Import the service into the module file where you intend to use it:
 
 ```js
 import { Module } from '@nestjs/common';
-import { AgentModule } from '@boldare/ai-assistant';
+import { AgentModule } from '@boldare/openai-assistant';
 import { GetNicknameAgent } from './get-nickname.agent';
 
 @Module({
