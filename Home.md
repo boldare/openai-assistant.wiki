@@ -15,4 +15,6 @@
 
 1. [AI Assistant](https://github.com/boldare/ai-assistant/wiki/%F0%9F%A4%96-AI-Assistant)
 2. [Repository](https://github.com/boldare/ai-assistant/wiki/%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB-Repository)
+3. [Chatbot ‐ Client application](https://github.com/boldare/ai-assistant/wiki/%F0%9F%92%AC-Chatbot-%E2%80%90-Client-application)
+4. [Integrating Chatbot into Your Website](https://github.com/boldare/ai-assistant/wiki/%F0%9F%96%87-Integrating-Chatbot-into-Your-Website)
 
