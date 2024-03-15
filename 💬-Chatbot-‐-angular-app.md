@@ -1,0 +1,1 @@
+The SPA application is based on the [Angular](https://angular.io/) framework. The application is a simple chatbot client that uses the `@boldare/ai-assistant` library to communicate with the assistant.
