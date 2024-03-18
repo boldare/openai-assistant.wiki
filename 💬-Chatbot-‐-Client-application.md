@@ -10,10 +10,10 @@ You can change the configuration to match your environment.
 | `appUrl`                  | The URL of the application.                                                        |
 | `apiUrl`                  | The URL of the API application.                                                    |
 | `websocketUrl`            | The URL of the WebSocket server.                                                   |
-| `isThreadMemorized`       | Set to `true` if you want to use the thread memory.                                |
-| `isAudioEnabled`          | Set to `true` if you want to use the audio features.                               |
-| `isTranscriptionEnabled`  | Set to `true` if you want to use the transcript feature.                           |
-| `isAttachmentEnabled`     | Set to `true` if you want to use the attachments feature.                          |
-| `isRefreshEnabled`        | Set to `true` if you want to use the refresh feature.                              |
+| `isThreadMemorized`       | Set to `true` if you want to use the thread memory (keeping thread history).       |
+| `isAudioEnabled`          | Set to `true` if you want to use the audio features (play audio for the message).  |
+| `isTranscriptionEnabled`  | Set to `true` if you want to use the transcript feature (audio recording button).  |
+| `isAttachmentEnabled`     | Set to `true` if you want to use the attachments feature for a single message.     |
+| `isRefreshEnabled`        | Set to `true` if you want to use the refresh feature for the chatbot.              |
 | `isConfigEnabled`         | Set to `true` if you want to use the configuration feature (config form).          |
 | `isAutoOpen`              | Set to `true` if you want to open the chatbot automatically.                       |
