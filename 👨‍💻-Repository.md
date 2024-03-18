@@ -23,7 +23,7 @@ Set up your environment variables, copy the `.env.dist` file to `.env` file in t
 cp .env.dist .env
 ```
 
-More details you can find in the assistant [AI documentation](wiki/%F0%9F%A4%96-AI-Assistant#step-2-env-variables)
+More details you can find in the assistant [AI documentation](https://github.com/boldare/openai-assistant/wiki/%F0%9F%A4%96-AI-Assistant#step-2-env-variables)
 
 ### Step 3: Run applications
 
