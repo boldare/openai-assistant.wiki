@@ -16,7 +16,7 @@ Introducing the NestJS library, designed to harness the power of OpenAI's Assist
 - **Embedded chatbot**: The library provides a way to embed the chatbot on various websites through JavaScript scripts.
 - **Chatbot client application**: The repository includes an example client application (SPA) with a chatbot.
 
-## Getting started
+## 🏆 Getting started
 
 In this section, you will learn how to integrate the AI Assistant library into your NestJS application. The following steps will guide you through the process of setting up the library and creating simple functionalities.
 
