@@ -23,7 +23,7 @@ Set up your environment variables, copy the `.env.dist` file to `.env` file in t
 cp .env.dist .env
 ```
 
-Please note that the `.env` file should not be committed to the repository. Add it to the `.gitignore` file to prevent it from being committed.
+More details you can find in the assistant [AI documentation](wiki/%F0%9F%A4%96-AI-Assistant#step-2-env-variables)
 
 ### Step 3: Run applications
 
