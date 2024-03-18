@@ -122,7 +122,7 @@ Below is an example of a service that extends the `AgentBase` class:
 ```js
 @Injectable()
 export class GetNicknameAgent extends AgentBase {
-  definition: AssistantCreateParams.AssistantToolsFunction = {
+  override definition: AssistantCreateParams.AssistantToolsFunction = {
     type: 'function',
     function: {
       name: this.constructor.name,
@@ -140,11 +140,11 @@ export class GetNicknameAgent extends AgentBase {
     },
   };
 
-  constructor(protected readonly agentService: AgentService) {
+  constructor(override readonly agentService: AgentService) {
     super(agentService);
   }
 
-  async output(data: AgentData): Promise<string> {
+  override async output(data: AgentData): Promise<string> {
     // TODO: Your logic here
     return 'Your string value';
   }
