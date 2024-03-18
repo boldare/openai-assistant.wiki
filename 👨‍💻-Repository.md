@@ -23,6 +23,8 @@ Set up your environment variables, copy the `.env.dist` file to `.env` file in t
 cp .env.dist .env
 ```
 
+Please note that the `.env` file should not be committed to the repository. Add it to the `.gitignore` file to prevent it from being committed.
+
 ### Step 3: Run applications
 
 ```bash
