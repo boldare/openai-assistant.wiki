@@ -66,6 +66,8 @@ Configure the settings for your assistant. For more information about assistant 
 
 ```js
 // chat.config.ts file
+import { AssistantConfigParams } from '@boldare/openai-assistant';
+import { AssistantCreateParams } from 'openai/resources/beta';
 
 // Default OpenAI configuration
 export const assistantParams: AssistantCreateParams = {
