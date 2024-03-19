@@ -187,11 +187,11 @@ Import the service into the module file where you intend to use it:
 ```js
 import { Module } from '@nestjs/common';
 import { AgentModule } from '@boldare/openai-assistant';
-import { GetNicknameAgent } from './get-nickname.agent';
+import { GetCurrentWeatherAgent } from './get-current-weather.agent';
 
 @Module({
   imports: [AgentModule],
-  providers: [GetNicknameAgent],
+  providers: [GetCurrentWeatherAgent],
 })
 export class AgentsModule {}
 ```
