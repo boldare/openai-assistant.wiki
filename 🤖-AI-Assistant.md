@@ -89,11 +89,32 @@ export const assistantConfig: AssistantConfigParams = {
 };
 ```
 
+If you want to use the WebSockets, create a new service that extends the `ChatGateway` class and add it to the `providers` array in the `app.module.ts` file.
+The WebSocket server will be available at the `/` endpoint, and the [REST API](https://assistant.ai.boldare.dev/api/docs) will be available at the `/api` endpoint (depending on the API prefix).
+
+```typescript
+import { ChatGateway, ChatService } from '@boldare/openai-assistant';
+import { WebSocketGateway } from '@nestjs/websockets';
+
+@WebSocketGateway({
+  // CORS configuration
+  cors: {
+    origin: '*',
+  }
+})
+export class ChatSockets extends ChatGateway {
+  constructor(override readonly chatsService: ChatService) {
+    super(chatsService);
+  }
+}
+```
+
 Import the AI Assistant module with your configuration into the module file where you intend to use it:
 
 ```js
 @Module({
   imports: [AssistantModule.forRoot(assistantConfig)],
+  providers: [ChatSockets],
 })
 export class ChatbotModule {}
 ```
@@ -172,6 +193,7 @@ and remember to add the `AgentsModule` above the `AssistantModule` in your main 
 ```js
 @Module({
   imports: [AgentsModule, AssistantModule.forRoot(assistantConfig)],
+  providers: [ChatSockets],
 })
 export class ChatModule {}
 ```
