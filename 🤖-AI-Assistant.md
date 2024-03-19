@@ -142,21 +142,22 @@ Below is an example of a service that extends the `AgentBase` class:
 
 ```js
 @Injectable()
-export class GetNicknameAgent extends AgentBase {
+export class GetCurrentWeatherAgent extends AgentBase {
   override definition: AssistantCreateParams.AssistantToolsFunction = {
     type: 'function',
     function: {
       name: this.constructor.name,
-      description: `Get the nickname of a city`,
+      description: 'Get the current weather in location',
       parameters: {
         type: 'object',
         properties: {
-          location: {
+          city: {
             type: 'string',
-            description: 'The city and state e.g. San Francisco, CA',
+            description:
+              'Name of the city e.g. Warsaw, San Francisco, Paris, etc.',
           },
         },
-        required: ['location'],
+        required: ['city'],
       },
     },
   };
