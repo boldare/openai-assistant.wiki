@@ -89,8 +89,19 @@ export const assistantConfig: AssistantConfigParams = {
 };
 ```
 
-If you want to use the WebSockets, create a new service that extends the `ChatGateway` class and add it to the `providers` array in the `app.module.ts` file.
-The WebSocket server will be available at the `/` endpoint, and the [REST API](https://assistant.ai.boldare.dev/api/docs) will be available at the `/api` endpoint (depending on the API prefix).
+Import the AI Assistant module with your configuration into the module file where you intend to use it:
+
+```js
+@Module({
+  imports: [AssistantModule.forRoot(assistantConfig)],
+  providers: [ChatSockets],
+})
+export class ChatbotModule {}
+```
+
+#### Websockets
+
+If you want to use the WebSockets, create a new service that extends the `ChatGateway` class. The WebSocket server will be available at the `/` endpoint, and the [REST API](https://assistant.ai.boldare.dev/api/docs) will be available at the `/api` endpoint (depending on the API prefix).
 
 ```typescript
 import { ChatGateway, ChatService } from '@boldare/openai-assistant';
@@ -109,7 +120,7 @@ export class ChatSockets extends ChatGateway {
 }
 ```
 
-Import the AI Assistant module with your configuration into the module file where you intend to use it:
+Adds it to the `providers` array in the module file:
 
 ```js
 @Module({
@@ -118,10 +129,6 @@ Import the AI Assistant module with your configuration into the module file wher
 })
 export class ChatbotModule {}
 ```
-
-Automatically, the library will add WebSockets ([chat.gateway.ts](../../libs/openai-assistant/src/lib/chat/chat.gateway.ts)) and a [REST API](https://assistant.ai.boldare.dev/api/docs) for the assistant. The WebSocket server will be available at the `/` endpoint, and the [REST API](https://assistant.ai.boldare.dev/api/docs) will be available at the `/api` endpoint (depending on the API prefix).
-
-#### Websockets events
 
 Currently, the library provides the following WebSocket events:
 
