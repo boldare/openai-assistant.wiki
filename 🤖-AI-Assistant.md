@@ -96,7 +96,7 @@ Import the AI Assistant module with your configuration into the module file wher
 ```js
 @Module({
   imports: [AssistantModule.forRoot(assistantConfig)],
-  providers: [ChatSockets],
+  providers: [],
 })
 export class ChatbotModule {}
 ```
