@@ -17,3 +17,4 @@ You can change the configuration to match your environment.
 | `isRefreshEnabled`        | Set to `true` if you want to use the refresh feature for the chatbot.              |
 | `isConfigEnabled`         | Set to `true` if you want to use the configuration feature (config form).          |
 | `isAutoOpen`              | Set to `true` if you want to open the chatbot automatically.                       |
+| `isStreamingEnabled`      | Set to `true` if you want to use streaming for AI responses.                       |
