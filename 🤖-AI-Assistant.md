@@ -10,6 +10,7 @@ Introducing the NestJS library, designed to harness the power of OpenAI's Assist
 - **File support**: The library provides a way to add files to the assistant, which allows you to extend the assistant's knowledge base with custom data.
 - **TTS (Text-to-Speech)**: The library provides a way to convert text to speech, which allows you to create voice-based interactions with the assistant.
 - **STT (Speech-to-Text)**: The library provides a way to convert speech to text, which allows you to create voice-based interactions with the assistant.
+- **Streaming**: The library provides streaming events for AI resopnses.
 
 #### Additional features in the repository
 
@@ -134,10 +135,23 @@ export class ChatbotModule {}
 
 Currently, the library provides the following WebSocket events:
 
-| Event name         | Description                                              |
-| ------------------ | -------------------------------------------------------- |
-| `send_message`     | The event is emitted when the user sends a message.      |
-| `message_received` | The event is emitted when the assistant sends a message. |
+| Event name        | Description                                                                                                                                        |
+|-------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
+| `callStart`       | The event is emitted when the user sends a message.                                                                                                |
+| `callDone`        | The event is emitted when the assistant sends a message.                                                                                           |
+| `messageCreated`  | Occurs when a message is created [(details)](https://github.com/openai/openai-node/blob/master/helpers.md#assistant-events).                       |
+| `messageDelta`    | Occurs when parts of a Message are being streamed [(details)](https://github.com/openai/openai-node/blob/master/helpers.md#assistant-events).      |
+| `messageDone`     | Occurs when a message is completed [(details)](https://github.com/openai/openai-node/blob/master/helpers.md#assistant-events).                     |
+| `textCreated`     | Occurs when a text content is created [(details)](https://github.com/openai/openai-node/blob/master/helpers.md#assistant-events).                  |
+| `textDelta`       | Occurs when parts of a text content are being streamed [(details)](https://github.com/openai/openai-node/blob/master/helpers.md#assistant-events). |
+| `textDone`        | Occurs when a text content is completed [(details)](https://github.com/openai/openai-node/blob/master/helpers.md#assistant-events).                |
+| `imageFileDone`   | Occurs when a image file is available [(details)](https://github.com/openai/openai-node/blob/master/helpers.md#assistant-events).                  |
+| `toolCallCreated` | Occurs when a tool call is created [(details)](https://github.com/openai/openai-node/blob/master/helpers.md#assistant-events).                     |
+| `toolCallDelta`   | Occurs when parts of a tool call are being streamed [(details)](https://github.com/openai/openai-node/blob/master/helpers.md#assistant-events).    |
+| `toolCallDone`    | Occurs when a tool call is completed [(details)](https://github.com/openai/openai-node/blob/master/helpers.md#assistant-events).                   |
+| `RunStepCreated`  | Occurs when a run step is created [(details)](https://github.com/openai/openai-node/blob/master/helpers.md#assistant-events).                      |
+| `RunStepDelta`    | Occurs when parts of a run step are being streamed [(details)](https://github.com/openai/openai-node/blob/master/helpers.md#assistant-events).     |
+| `RunStepDone`     | Occurs when a run step is completed [(details)](https://github.com/openai/openai-node/blob/master/helpers.md#assistant-events).                    |
 
 ### Step 4: Function calling
 
