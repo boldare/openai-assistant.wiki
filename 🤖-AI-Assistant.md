@@ -166,7 +166,7 @@ Below is an example of a service that extends the `AgentBase` class:
 ```js
 @Injectable()
 export class GetCurrentWeatherAgent extends AgentBase {
-  override definition: AssistantCreateParams.AssistantToolsFunction = {
+  override definition: FunctionTool = {
     type: 'function',
     function: {
       name: this.constructor.name,
