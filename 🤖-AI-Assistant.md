@@ -196,7 +196,7 @@ export class GetCurrentWeatherAgent extends AgentBase {
 }
 ```
 
-More examples can be found in the [agents](../../apps/api/src/app/chat/agents) directory.
+More examples can be found in the [agents](https://github.com/boldare/openai-assistant/tree/main/apps/api/src/app/chat/agents) directory.
 
 Import the service into the module file where you intend to use it:
 
