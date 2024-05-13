@@ -88,7 +88,6 @@ export const assistantConfig: AssistantConfigParams = {
   id: process.env['ASSISTANT_ID'],                  // OpenAI API Key
   params: assistantParams,                          // AssistantCreateParams
   filesDir: './apps/api/src/app/knowledge',         // Knowledge Base - path to the directory with files (the final path is "fileDir" + "single file")
-  files: ['file1.txt', 'file2.json'],               // Knowledge Base - list of file names (or paths if you didn't fill in the above parameter)
   toolResources: {
     fileSearch: {
       // Syntax: [name of collection]: [list of files or paths if you didn't fill the `fileDir` property].
