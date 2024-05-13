@@ -75,12 +75,12 @@ export const assistantParams: AssistantCreateParams = {
   name: 'Your assistant name',
   instructions: `You are a chatbot assistant. Speak briefly and clearly.`,
   tools: [
-    { type: 'code_interpreter' },
-    { type: 'retrieval' },
+    { type: 'code_interpreter' }, 
+    { type: 'file_search' }
     // (...) function calling - functions are configured by extended services
   ],
-  model: 'gpt-4-1106-preview',
-  metadata: {},
+  model: 'gpt-4-turbo',
+  temperature: 0.05,
 };
 
 // Additional configuration for our assistant
@@ -89,6 +89,16 @@ export const assistantConfig: AssistantConfigParams = {
   params: assistantParams,                          // AssistantCreateParams
   filesDir: './apps/api/src/app/knowledge',         // Knowledge Base - path to the directory with files (the final path is "fileDir" + "single file")
   files: ['file1.txt', 'file2.json'],               // Knowledge Base - list of file names (or paths if you didn't fill in the above parameter)
+  toolResources: {
+    fileSearch: {
+      // Syntax: [name of collection]: [list of files or paths if you didn't fill the `fileDir` property].
+      boldare: ['33-things-to-ask-your-digital-product-development-partner.md'], 
+    },
+    codeInterpreter: {
+      // List of files or paths if you didn't fill the `fileDir` property.
+      fileNames: [],
+    },
+  },
 };
 ```
 
